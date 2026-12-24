@@ -11,3 +11,7 @@ __pycache__/
 **/.env.*
 *.pyc
 *.sqlite3
+
+# Track only sanitized environment templates
+!.env.example
+!**/.env.example
